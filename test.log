@@ -1,0 +1,2 @@
+dgx-attacc: (H100 x 1), PIM:bank, [Lin, Lout, batch]: [2048, 128, 1]
+---Run simple mode Batch 1 Lin 2048 Lout 128 pipe True parall True---
